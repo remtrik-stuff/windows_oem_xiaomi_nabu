@@ -8,7 +8,7 @@ Class       = Media
 ClassGuid   = {4d36e96c-e325-11ce-bfc1-08002be10318}
 Provider    = %ManufacturerName%
 CatalogFile = XiaomiPad5_cs35l41.cat
-DriverVer = 08/03/2026,11.28.24.473
+DriverVer = 12/09/2026,7.47.18.919
 PnpLockdown = 1
 
 [DestinationDirs]
@@ -91,4 +91,3 @@ cs35l41.DeviceDesc = "Cirrus Logic CS35L41 Codec" ; Cirrus Logic CS35L41 I2S Amp
 cs35l41.SVCDESC    = "CS35L41 Service"
 
 REG_SZ                  = 0x00000000
-
