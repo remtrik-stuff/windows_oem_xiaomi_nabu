@@ -1,18 +1,37 @@
-Copyright (c) 2017-2023 The DuoWoA authors
+Copyright (c) 2017-2026 The DuoWoA authors
 
-Copyright (c) 2011-2023 Qualcomm Incorporated
+Copyright (c) 2024-2026 Rostislav Lastochkin
 
-Copyright (c) 2019-2023 Microsoft Corporation
-
+Copyright (c) 2011-2026 Qualcomm Incorporated
 
 This repository contains binary files sourced from Qualcomm Snapdragon 8cx
-laptops/tablets as well as the Surface Duo 1 and 2 original android firmware.
+laptops/tablets as well as the Xiaomi Pad 5 original android firmware.
 
+------------DuoWoA authors License Terms Begin Here-------------------
+MIT License
 
-Use of Surface Duo 1 and Surface Duo 2 firmware files is governed by the terms
-of the Surface Duo E-OS License, in which is specified the use of firmware files
-is strictly only allowed for use on Surface Duo devices.
+Copyright (c) 2018-2026 WOA Project
+Copyright (c) 2018-2026 The LumiaWoA authors
+Copyright (c) 2018-2026 The DuoWoA authors
 
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+----------------------------------DuoWoA authors License Terms End Here------------------------------------
 
 Qualcomm Snapdragon 8cx Drivers are strictly the intellectual property of
 Qualcomm Technologies Inc.
