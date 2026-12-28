@@ -48,6 +48,7 @@ Tag            = 1
 ServiceBinary  = %12%\OrientationMonitor.exe
 
 [Strings]
+SPSVCINST_ASSOCSERVICE= 0x00000002
 ManufacturerName       = "remtrik"
 DiskName               = "OrientationMonitor Installation Disk"
 OrientationMonitor.DeviceDesc = "Orientation Monitor"
